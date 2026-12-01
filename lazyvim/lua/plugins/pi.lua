@@ -1,12 +1,18 @@
 return {
   {
-    "pablopunk/pi.nvim",
+    "carderne/pi-nvim",
+    opts = {
+      set_default_keymaps = false,
+    },
     keys = {
       { "<leader>a", desc = "+ai (pi)" },
-      { "<leader>aa", ":PiAsk<CR>", desc = "Ask Pi" },
-      { "<leader>aa", ":PiAskSelection<CR>", mode = "v", desc = "Ask Pi (selection)" },
-      { "<leader>ac", ":PiCancel<CR>", desc = "Cancel the active Pi request immediately" },
-      { "<leader>al", ":PiLog<CR>", desc = "Open the Pi session log in a new split" },
+      { "<leader>aa", ":Pi<CR>", desc = "Pi: Ask" },
+      { "<leader>ap", ":PiSend<CR>", desc = "Pi: Send prompt" },
+      { "<leader>af", ":PiSendFile<CR>", desc = "Pi: Send prompt and file" },
+      { "<leader>ab", ":PiSendBuffer<CR>", desc = "Pi: Send prompt and buffer" },
+      { "<leader>aa", ":PiSendSelection<CR>", mode = "v", desc = "Pi: Send prompt selection" },
+      { "<leader>ap", ":PiPing<CR>", desc = "Pi: Ping" },
+      { "<leader>as", ":PiSessions<CR>", desc = "Pi: Sessions" },
     },
   },
 }
